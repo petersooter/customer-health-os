@@ -1,0 +1,11 @@
+account_name,contract_expires,k_trajectory,meeting_quality_trend,meeting_quality_avg_30d,low_value_streak,last_interaction,champion_engagement,key_contacts_count,oldest_open_item_days,total_open_items,health
+Acme Corp,2026-06-15,stalling,down,3.8,3,2026-04-28,passive,1,35,8,yellow
+Bright Systems,2026-11-30,accelerating,up,8.2,0,2026-05-14,active,4,3,2,green
+Coastal Partners,2026-07-01,neutral,stable,5.5,1,2026-05-10,active,2,12,4,green
+Delta Logistics,2026-05-20,stalling,down,2.9,4,2026-04-15,lost,1,42,11,red
+Echo Dynamics,2027-02-28,implemented,stable,6.0,0,2026-05-12,passive,3,7,3,green
+Falcon Industries,2026-08-31,stalling,down,4.1,2,2026-04-30,none,0,28,9,yellow
+Granite Financial,2026-12-15,accelerating,up,7.8,0,2026-05-15,active,5,2,1,green
+Harbor Tech,2026-09-30,neutral,stable,5.2,0,2026-05-08,passive,2,10,3,yellow
+Iris Solutions,2026-06-01,stalling,down,3.0,3,2026-04-20,lost,1,45,14,red
+Junction Labs,2027-01-31,implemented,up,8.5,0,2026-05-16,active,3,0,0,green

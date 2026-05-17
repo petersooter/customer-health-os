@@ -1,0 +1,4 @@
+# No external dependencies required for core scoring.
+# Optional dependencies for extended use:
+pandas>=1.5.0      # for DataFrame-based batch scoring
+pytest>=7.0.0      # for running tests
